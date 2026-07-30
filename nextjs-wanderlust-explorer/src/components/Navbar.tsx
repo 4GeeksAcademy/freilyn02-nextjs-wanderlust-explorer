@@ -12,9 +12,9 @@ type NavItem = {
 
 const navItems: NavItem[] = [
   { href: "/", label: "Home" },
-  { href: "/experiences", label: "Explorador" },
-  { href: "/favorites", label: "Favoritos" },
-  { href: "/profile", label: "Perfil" },
+  { href: "/experiences", label: "Explorer" },
+  { href: "/favorites", label: "Favorites" },
+  { href: "/profile", label: "Profile" },
 ];
 
 export default function Navbar() {
@@ -27,11 +27,11 @@ export default function Navbar() {
   };
 
   return (
-    <nav className="w-full border-b border-black/10 bg-white/80 backdrop-blur-sm">
+    <nav className="w-full border-b border-border bg-white/80 backdrop-blur-sm">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
         <Link
           href="/"
-          className="text-lg font-semibold tracking-tight text-slate-900"
+          className="font-heading text-lg font-semibold tracking-tight text-primary"
         >
           Wanderlust Explorer
         </Link>
@@ -48,21 +48,21 @@ export default function Navbar() {
                   className={[
                     "relative inline-flex items-center gap-2 rounded-md px-2 py-1 text-sm font-medium transition-colors sm:px-3",
                     active
-                      ? "text-slate-900"
-                      : "text-slate-500 hover:text-slate-800",
+                      ? "text-primary"
+                      : "text-text-muted hover:text-primary",
                   ].join(" ")}
                   aria-current={active ? "page" : undefined}
                 >
                   {item.label}
                   {item.href === "/favorites" ? (
-                    <span className="inline-flex min-w-5 items-center justify-center rounded-full bg-slate-100 px-1.5 py-0.5 text-xs font-semibold text-slate-700">
+                    <span className="inline-flex min-w-5 items-center justify-center rounded-full bg-surface px-1.5 py-0.5 text-xs font-semibold text-primary">
                       {favoritesCount}
                     </span>
                   ) : null}
                   <span
                     className={[
                       "absolute inset-x-2 -bottom-0.5 h-0.5 rounded-full transition-opacity sm:inset-x-3",
-                      active ? "bg-slate-900 opacity-100" : "opacity-0",
+                      active ? "bg-primary opacity-100" : "opacity-0",
                     ].join(" ")}
                   />
                 </Link>

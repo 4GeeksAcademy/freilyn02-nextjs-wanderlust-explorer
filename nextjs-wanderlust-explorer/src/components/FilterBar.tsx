@@ -22,13 +22,13 @@ export default function FilterBar({
   onSelectDestination,
 }: FilterBarProps) {
   return (
-    <section className="mb-8 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm sm:p-6">
+    <section className="mb-8 rounded-2xl border border-border bg-white p-4 shadow-sm sm:p-6">
       <input
         type="text"
         value={searchTerm}
         onChange={(e) => onChangeSearch(e.target.value)}
         placeholder="Buscar experiencias..."
-        className="mb-4 w-full rounded-xl border border-slate-300 p-3 text-sm outline-none ring-0 transition focus:border-blue-500"
+        className="mb-4 w-full rounded-xl border border-border p-3 text-sm outline-none ring-0 transition focus:border-primary"
       />
 
       <div className="flex flex-wrap gap-2">
@@ -43,8 +43,8 @@ export default function FilterBar({
               className={[
                 "rounded-full px-3 py-2 text-sm font-medium transition-colors",
                 active
-                  ? "bg-blue-600 text-white"
-                  : "bg-gray-100 text-slate-700 hover:bg-gray-200",
+                  ? "bg-accent text-white"
+                  : "bg-surface text-text-muted hover:bg-border",
               ].join(" ")}
               aria-pressed={active}
             >
@@ -57,7 +57,7 @@ export default function FilterBar({
       <select
         value={selectedDestination}
         onChange={(e) => onSelectDestination(e.target.value)}
-        className="mt-4 w-full rounded-xl border border-slate-300 p-3 text-sm outline-none ring-0 transition focus:border-blue-500"
+        className="mt-4 w-full rounded-xl border border-border p-3 text-sm outline-none ring-0 transition focus:border-primary"
       >
         {destinations.map((destination) => (
           <option key={destination} value={destination}>

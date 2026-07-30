@@ -1,154 +1,77 @@
-"use client";
+import Link from "next/link";
 
-import { useEffect, useMemo, useState } from "react";
-import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import ExperienceCard from "@/components/ExperienceCard";
+import { EXPERIENCE_CATEGORIES, experiences } from "@/data/experiences";
 
-import ExperienceGrid from "@/components/ExperienceGrid";
-import FilterBar from "@/components/FilterBar";
-import LoadingSkeleton from "@/components/LoadingSkeleton";
-import { experiences } from "@/data/experiences";
+const categoryLabels: Record<string, string> = {
+  Adventure: "Adventure",
+  Food: "Food",
+  Culture: "Culture",
+  Wellness: "Wellness",
+  Nature: "Nature",
+};
 
 export default function Home() {
-  const router = useRouter();
-  const pathname = usePathname();
-  const searchParams = useSearchParams();
-
-  const [searchTerm, setSearchTerm] = useState("");
-  const [selectedCategory, setSelectedCategory] = useState("Todas");
-  const [selectedDestination, setSelectedDestination] = useState("Todos");
-  const [isLoading, setIsLoading] = useState(true);
-
-  const categories = useMemo(
-    () => ["Todas", ...Array.from(new Set(experiences.map((experience) => experience.category)))],
-    [],
-  );
-
-  const destinations = useMemo(
-    () => ["Todos", ...Array.from(new Set(experiences.map((experience) => experience.location)))],
-    [],
-  );
-
-  const categoryLabels: Record<string, string> = {
-    Todas: "Todas",
-    Adventure: "Aventura",
-    Food: "Gastronomia",
-    Culture: "Cultura",
-    Wellness: "Relajacion",
-    Nature: "Naturaleza",
-  };
-
-  type FilterUpdates = {
-    search?: string;
-    category?: string;
-    destination?: string;
-  };
-
-  const updateFilters = (updates: FilterUpdates) => {
-    setIsLoading(true);
-
-    const nextSearch = updates.search ?? searchTerm;
-    const nextCategory = updates.category ?? selectedCategory;
-    const nextDestination = updates.destination ?? selectedDestination;
-
-    setSearchTerm(nextSearch);
-    setSelectedCategory(nextCategory);
-    setSelectedDestination(nextDestination);
-
-    const params = new URLSearchParams(searchParams.toString());
-
-    if (nextSearch.trim()) {
-      params.set("search", nextSearch.trim());
-    } else {
-      params.delete("search");
-    }
-
-    if (nextCategory !== "Todas") {
-      params.set("category", nextCategory);
-    } else {
-      params.delete("category");
-    }
-
-    if (nextDestination !== "Todos") {
-      params.set("destination", nextDestination);
-    } else {
-      params.delete("destination");
-    }
-
-    const nextQuery = params.toString();
-    const nextUrl = nextQuery ? `${pathname}?${nextQuery}` : pathname;
-    router.push(nextUrl, { scroll: false });
-  };
-
-  useEffect(() => {
-    const searchFromUrl = searchParams.get("search") ?? "";
-    const categoryFromUrl = searchParams.get("category") ?? "Todas";
-    const destinationFromUrl = searchParams.get("destination") ?? "Todos";
-
-    const isValidCategory = categories.includes(categoryFromUrl);
-    const isValidDestination = destinations.includes(destinationFromUrl);
-
-    const nextCategory = isValidCategory ? categoryFromUrl : "Todas";
-    const nextDestination = isValidDestination ? destinationFromUrl : "Todos";
-
-    queueMicrotask(() => {
-      setSearchTerm((prev) => (prev === searchFromUrl ? prev : searchFromUrl));
-      setSelectedCategory((prev) => (prev === nextCategory ? prev : nextCategory));
-      setSelectedDestination((prev) => (prev === nextDestination ? prev : nextDestination));
-    });
-  }, [searchParams, categories, destinations]);
-
-  useEffect(() => {
-    const timeoutId = window.setTimeout(() => {
-      setIsLoading(false);
-    }, 180);
-
-    return () => {
-      window.clearTimeout(timeoutId);
-    };
-  }, [searchTerm, selectedCategory, selectedDestination]);
-
-  const normalizedSearchTerm = searchTerm.trim().toLowerCase();
-
-  const filteredExperiences = experiences.filter((experience) => {
-    const matchesCategory = selectedCategory === "Todas"
-      ? true
-      : experience.category === selectedCategory;
-
-    const matchesDestination = selectedDestination === "Todos"
-      ? true
-      : experience.location === selectedDestination;
-
-    const matchesSearch = normalizedSearchTerm
-      ? experience.title.toLowerCase().includes(normalizedSearchTerm)
-      : true;
-
-    return matchesCategory && matchesDestination && matchesSearch;
-  });
+  const featuredExperiences = experiences.slice(0, 3);
 
   return (
-    <main className="mx-auto w-full max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
-      <header className="mb-8">
-        <h1 className="text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl">
+    <main className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+      <section className="flex flex-col items-center rounded-3xl bg-hero px-4 py-16 text-center">
+        <h1 className="font-heading text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl">
           Wanderlust Explorer
         </h1>
-        <p className="mt-2 text-sm text-slate-600 sm:text-base">
-          Descubre experiencias por texto y categoria, sin recargar la pagina.
+        <p className="mt-4 max-w-2xl text-base text-slate-700 sm:text-lg">
+          Discover travel experiences around the world. Search by text,
+          filter by category and destination, and save your favorites.
         </p>
-      </header>
+        <Link
+          href="/experiences"
+          className="mt-8 inline-flex items-center justify-center rounded-lg bg-blue-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-blue-700"
+        >
+          Explore experiences
+        </Link>
+      </section>
 
-      <FilterBar
-        searchTerm={searchTerm}
-        selectedCategory={selectedCategory}
-        selectedDestination={selectedDestination}
-        categories={categories}
-        destinations={destinations}
-        categoryLabels={categoryLabels}
-        onChangeSearch={(value) => updateFilters({ search: value })}
-        onSelectCategory={(value) => updateFilters({ category: value })}
-        onSelectDestination={(value) => updateFilters({ destination: value })}
-      />
+      <section className="py-12">
+        <h2 className="font-heading text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+          Browse by category
+        </h2>
+        <div className="mt-5 flex flex-wrap gap-3">
+          {EXPERIENCE_CATEGORIES.map((category) => (
+            <Link
+              key={category}
+              href={`/experiences?category=${category}`}
+              className="rounded-full bg-gray-100 px-4 py-2 text-sm font-medium text-slate-700 transition hover:bg-gray-200"
+            >
+              {categoryLabels[category] ?? category}
+            </Link>
+          ))}
+        </div>
+      </section>
 
-      {isLoading ? <LoadingSkeleton /> : <ExperienceGrid experiences={filteredExperiences} />}
+      <section className="pb-16">
+        <div className="flex items-center justify-between">
+          <h2 className="font-heading text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+            Featured experiences
+          </h2>
+          <Link
+            href="/experiences"
+            className="text-sm font-medium text-blue-600 hover:text-blue-700"
+          >
+            View all
+          </Link>
+        </div>
+
+        <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+          {featuredExperiences.map((experience, index) => (
+            <ExperienceCard
+              key={experience.id}
+              experience={experience}
+              imagePriority={index < 3}
+            />
+          ))}
+        </div>
+      </section>
     </main>
   );
 }

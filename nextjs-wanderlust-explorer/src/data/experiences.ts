@@ -33,7 +33,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Quito, Ecuador",
     price: 95,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=1"
+    imageUrl: "https://loremflickr.com/400/300/volcano,sunrise,hiking"
   },
   {
     id: "exp-002",
@@ -43,7 +43,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Seville, Spain",
     price: 38,
     rating: 4.7,
-    imageUrl: "https://picsum.photos/400/300?random=2"
+    imageUrl: "https://loremflickr.com/400/300/oldtown,architecture,plaza"
   },
   {
     id: "exp-003",
@@ -53,7 +53,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Bangkok, Thailand",
     price: 42,
     rating: 4.9,
-    imageUrl: "https://picsum.photos/400/300?random=3"
+    imageUrl: "https://loremflickr.com/400/300/streetfood,nightmarket,thailand"
   },
   {
     id: "exp-004",
@@ -63,7 +63,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Hakone, Japan",
     price: 130,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=4"
+    imageUrl: "https://loremflickr.com/400/300/hotspring,forest,onsen"
   },
   {
     id: "exp-005",
@@ -73,7 +73,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Lagos, Portugal",
     price: 55,
     rating: 4.7,
-    imageUrl: "https://picsum.photos/400/300?random=5"
+    imageUrl: "https://loremflickr.com/400/300/cliff,coast,hiking"
   },
   {
     id: "exp-006",
@@ -83,7 +83,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Reykjavik, Iceland",
     price: 165,
     rating: 4.9,
-    imageUrl: "https://picsum.photos/400/300?random=6"
+    imageUrl: "https://loremflickr.com/400/300/glacier,kayak,iceland"
   },
   {
     id: "exp-007",
@@ -93,7 +93,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Vienna, Austria",
     price: 49,
     rating: 4.6,
-    imageUrl: "https://picsum.photos/400/300?random=7"
+    imageUrl: "https://loremflickr.com/400/300/palace,royal,vienna"
   },
   {
     id: "exp-008",
@@ -103,7 +103,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Bologna, Italy",
     price: 78,
     rating: 4.9,
-    imageUrl: "https://picsum.photos/400/300?random=8"
+    imageUrl: "https://loremflickr.com/400/300/pasta,cookingclass,italy"
   },
   {
     id: "exp-009",
@@ -113,7 +113,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Canggu, Indonesia",
     price: 32,
     rating: 4.7,
-    imageUrl: "https://picsum.photos/400/300?random=9"
+    imageUrl: "https://loremflickr.com/400/300/yoga,beach,sunrise"
   },
   {
     id: "exp-010",
@@ -123,7 +123,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "La Fortuna, Costa Rica",
     price: 64,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=10"
+    imageUrl: "https://loremflickr.com/400/300/waterfall,jungle,rainforest"
   },
   {
     id: "exp-011",
@@ -133,7 +133,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Dubai, United Arab Emirates",
     price: 120,
     rating: 4.6,
-    imageUrl: "https://picsum.photos/400/300?random=11"
+    imageUrl: "https://loremflickr.com/400/300/desert,dunebuggy,sunset"
   },
   {
     id: "exp-012",
@@ -143,7 +143,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Merida, Mexico",
     price: 58,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=12"
+    imageUrl: "https://loremflickr.com/400/300/mayanruins,temple,mexico"
   },
   {
     id: "exp-013",
@@ -153,7 +153,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Lyon, France",
     price: 92,
     rating: 4.9,
-    imageUrl: "https://picsum.photos/400/300?random=13"
+    imageUrl: "https://loremflickr.com/400/300/market,cooking,france"
   },
   {
     id: "exp-014",
@@ -163,7 +163,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Innsbruck, Austria",
     price: 88,
     rating: 4.6,
-    imageUrl: "https://picsum.photos/400/300?random=14"
+    imageUrl: "https://loremflickr.com/400/300/spa,mountain,sauna"
   },
   {
     id: "exp-015",
@@ -173,7 +173,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Cartagena, Colombia",
     price: 47,
     rating: 4.7,
-    imageUrl: "https://picsum.photos/400/300?random=15"
+    imageUrl: "https://loremflickr.com/400/300/birdwatching,wetland,boat"
   },
   {
     id: "exp-016",
@@ -183,7 +183,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Pokhara, Nepal",
     price: 110,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=16"
+    imageUrl: "https://loremflickr.com/400/300/cave,canyon,adventure"
   },
   {
     id: "exp-017",
@@ -193,7 +193,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Kanazawa, Japan",
     price: 44,
     rating: 4.7,
-    imageUrl: "https://picsum.photos/400/300?random=17"
+    imageUrl: "https://loremflickr.com/400/300/samurai,japan,history"
   },
   {
     id: "exp-018",
@@ -203,7 +203,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Madrid, Spain",
     price: 67,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=18"
+    imageUrl: "https://loremflickr.com/400/300/tapas,wine,spain"
   },
   {
     id: "exp-019",
@@ -213,7 +213,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Tulum, Mexico",
     price: 54,
     rating: 4.7,
-    imageUrl: "https://picsum.photos/400/300?random=19"
+    imageUrl: "https://loremflickr.com/400/300/soundbath,meditation,sunset"
   },
   {
     id: "exp-020",
@@ -223,7 +223,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Banff, Canada",
     price: 73,
     rating: 4.9,
-    imageUrl: "https://picsum.photos/400/300?random=20"
+    imageUrl: "https://loremflickr.com/400/300/nationalpark,mountain,lake"
   },
   {
     id: "exp-021",
@@ -233,7 +233,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Valladolid, Mexico",
     price: 84,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=21"
+    imageUrl: "https://loremflickr.com/400/300/cenote,jump,mexico"
   },
   {
     id: "exp-022",
@@ -243,7 +243,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Prague, Czech Republic",
     price: 41,
     rating: 4.6,
-    imageUrl: "https://picsum.photos/400/300?random=22"
+    imageUrl: "https://loremflickr.com/400/300/cathedral,medieval,prague"
   },
   {
     id: "exp-023",
@@ -253,7 +253,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Porto, Portugal",
     price: 82,
     rating: 4.9,
-    imageUrl: "https://picsum.photos/400/300?random=23"
+    imageUrl: "https://loremflickr.com/400/300/seafood,grill,coast"
   },
   {
     id: "exp-024",
@@ -263,7 +263,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Miskolc, Hungary",
     price: 59,
     rating: 4.5,
-    imageUrl: "https://picsum.photos/400/300?random=24"
+    imageUrl: "https://loremflickr.com/400/300/thermalcave,bath,relaxation"
   },
   {
     id: "exp-025",
@@ -273,7 +273,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Key West, United States",
     price: 66,
     rating: 4.7,
-    imageUrl: "https://picsum.photos/400/300?random=25"
+    imageUrl: "https://loremflickr.com/400/300/mangrove,kayak,wildlife"
   },
   {
     id: "exp-026",
@@ -283,7 +283,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Chamonix, France",
     price: 145,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=26"
+    imageUrl: "https://loremflickr.com/400/300/viaferrata,alpine,climbing"
   },
   {
     id: "exp-027",
@@ -293,7 +293,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Istanbul, Turkey",
     price: 36,
     rating: 4.6,
-    imageUrl: "https://picsum.photos/400/300?random=27"
+    imageUrl: "https://loremflickr.com/400/300/museum,silkroad,istanbul"
   },
   {
     id: "exp-028",
@@ -303,7 +303,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Hong Kong, China",
     price: 74,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=28"
+    imageUrl: "https://loremflickr.com/400/300/dimsum,dumplings,hongkong"
   },
   {
     id: "exp-029",
@@ -313,7 +313,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Ericeira, Portugal",
     price: 40,
     rating: 4.6,
-    imageUrl: "https://picsum.photos/400/300?random=29"
+    imageUrl: "https://loremflickr.com/400/300/meditation,cliff,ocean"
   },
   {
     id: "exp-030",
@@ -323,7 +323,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Bled, Slovenia",
     price: 35,
     rating: 4.7,
-    imageUrl: "https://picsum.photos/400/300?random=30"
+    imageUrl: "https://loremflickr.com/400/300/lake,pineforest,alpine"
   },
   {
     id: "exp-031",
@@ -333,7 +333,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Queenstown, New Zealand",
     price: 102,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=31"
+    imageUrl: "https://loremflickr.com/400/300/rafting,rapids,river"
   },
   {
     id: "exp-032",
@@ -343,7 +343,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Nevsehir, Turkey",
     price: 57,
     rating: 4.7,
-    imageUrl: "https://picsum.photos/400/300?random=32"
+    imageUrl: "https://loremflickr.com/400/300/undergroundcity,tunnel,cave"
   },
   {
     id: "exp-033",
@@ -353,7 +353,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Antigua, Guatemala",
     price: 53,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=33"
+    imageUrl: "https://loremflickr.com/400/300/coffee,farm,cupping"
   },
   {
     id: "exp-034",
@@ -363,7 +363,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Tallinn, Estonia",
     price: 48,
     rating: 4.5,
-    imageUrl: "https://picsum.photos/400/300?random=34"
+    imageUrl: "https://loremflickr.com/400/300/salttherapy,sauna,spa"
   },
   {
     id: "exp-035",
@@ -373,7 +373,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Cairns, Australia",
     price: 118,
     rating: 4.9,
-    imageUrl: "https://picsum.photos/400/300?random=35"
+    imageUrl: "https://loremflickr.com/400/300/snorkel,reef,coral"
   },
   {
     id: "exp-036",
@@ -383,7 +383,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Monteverde, Costa Rica",
     price: 89,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=36"
+    imageUrl: "https://loremflickr.com/400/300/zipline,jungle,canopy"
   },
   {
     id: "exp-037",
@@ -393,7 +393,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Budapest, Hungary",
     price: 29,
     rating: 4.5,
-    imageUrl: "https://picsum.photos/400/300?random=37"
+    imageUrl: "https://loremflickr.com/400/300/tram,history,budapest"
   },
   {
     id: "exp-038",
@@ -403,7 +403,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Oaxaca, Mexico",
     price: 46,
     rating: 4.7,
-    imageUrl: "https://picsum.photos/400/300?random=38"
+    imageUrl: "https://loremflickr.com/400/300/chocolate,cacao,mexico"
   },
   {
     id: "exp-039",
@@ -413,7 +413,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Kochi, India",
     price: 70,
     rating: 4.6,
-    imageUrl: "https://picsum.photos/400/300?random=39"
+    imageUrl: "https://loremflickr.com/400/300/ayurveda,massage,india"
   },
   {
     id: "exp-040",
@@ -423,7 +423,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Tozeur, Tunisia",
     price: 51,
     rating: 4.6,
-    imageUrl: "https://picsum.photos/400/300?random=40"
+    imageUrl: "https://loremflickr.com/400/300/desertoasis,ecology,dunes"
   },
   {
     id: "exp-041",
@@ -433,7 +433,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Moab, United States",
     price: 132,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=41"
+    imageUrl: "https://loremflickr.com/400/300/canyon,rappel,rock"
   },
   {
     id: "exp-042",
@@ -443,7 +443,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Athens, Greece",
     price: 39,
     rating: 4.7,
-    imageUrl: "https://picsum.photos/400/300?random=42"
+    imageUrl: "https://loremflickr.com/400/300/ancientruins,agora,greece"
   },
   {
     id: "exp-043",
@@ -453,7 +453,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Marrakesh, Morocco",
     price: 43,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=43"
+    imageUrl: "https://loremflickr.com/400/300/spicemarket,bazaar,morocco"
   },
   {
     id: "exp-044",
@@ -463,7 +463,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Shanghai, China",
     price: 27,
     rating: 4.5,
-    imageUrl: "https://picsum.photos/400/300?random=44"
+    imageUrl: "https://loremflickr.com/400/300/taichi,river,morning"
   },
   {
     id: "exp-045",
@@ -473,7 +473,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Boquete, Panama",
     price: 52,
     rating: 4.7,
-    imageUrl: "https://picsum.photos/400/300?random=45"
+    imageUrl: "https://loremflickr.com/400/300/cloudforest,boardwalk,orchid"
   },
   {
     id: "exp-046",
@@ -483,7 +483,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Rjukan, Norway",
     price: 170,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=46"
+    imageUrl: "https://loremflickr.com/400/300/iceclimbing,frozen,mountain"
   },
   {
     id: "exp-047",
@@ -493,7 +493,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Cusco, Peru",
     price: 34,
     rating: 4.7,
-    imageUrl: "https://picsum.photos/400/300?random=47"
+    imageUrl: "https://loremflickr.com/400/300/folklore,craft,artisan"
   },
   {
     id: "exp-048",
@@ -503,7 +503,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Napa, United States",
     price: 85,
     rating: 4.6,
-    imageUrl: "https://picsum.photos/400/300?random=48"
+    imageUrl: "https://loremflickr.com/400/300/farmhouse,brunch,countryside"
   },
   {
     id: "exp-049",
@@ -513,7 +513,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Helsinki, Finland",
     price: 62,
     rating: 4.6,
-    imageUrl: "https://picsum.photos/400/300?random=49"
+    imageUrl: "https://loremflickr.com/400/300/nordic,sauna,wellness"
   },
   {
     id: "exp-050",
@@ -523,7 +523,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Ponta Delgada, Portugal",
     price: 60,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=50"
+    imageUrl: "https://loremflickr.com/400/300/volcanocrater,hiking,geology"
   },
   {
     id: "exp-051",
@@ -533,7 +533,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Ica, Peru",
     price: 68,
     rating: 4.7,
-    imageUrl: "https://picsum.photos/400/300?random=51"
+    imageUrl: "https://loremflickr.com/400/300/sandboarding,desert,dunes"
   },
   {
     id: "exp-052",
@@ -543,7 +543,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Havana, Cuba",
     price: 31,
     rating: 4.5,
-    imageUrl: "https://picsum.photos/400/300?random=52"
+    imageUrl: "https://loremflickr.com/400/300/colonialarchitecture,havana,street"
   },
   {
     id: "exp-053",
@@ -553,7 +553,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Osaka, Japan",
     price: 99,
     rating: 4.9,
-    imageUrl: "https://picsum.photos/400/300?random=53"
+    imageUrl: "https://loremflickr.com/400/300/sushi,japan,cooking"
   },
   {
     id: "exp-054",
@@ -563,7 +563,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Fez, Morocco",
     price: 57,
     rating: 4.6,
-    imageUrl: "https://picsum.photos/400/300?random=54"
+    imageUrl: "https://loremflickr.com/400/300/hammam,steam,morocco"
   },
   {
     id: "exp-055",
@@ -573,7 +573,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Tulcea, Romania",
     price: 63,
     rating: 4.7,
-    imageUrl: "https://picsum.photos/400/300?random=55"
+    imageUrl: "https://loremflickr.com/400/300/riverdelta,wildlife,boat"
   },
   {
     id: "exp-056",
@@ -583,7 +583,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Medellin, Colombia",
     price: 76,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=56"
+    imageUrl: "https://loremflickr.com/400/300/mountainbike,descent,valley"
   },
   {
     id: "exp-057",
@@ -593,7 +593,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Siem Reap, Cambodia",
     price: 45,
     rating: 4.9,
-    imageUrl: "https://picsum.photos/400/300?random=57"
+    imageUrl: "https://loremflickr.com/400/300/temple,dawn,cambodia"
   },
   {
     id: "exp-058",
@@ -603,7 +603,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Mendoza, Argentina",
     price: 87,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=58"
+    imageUrl: "https://loremflickr.com/400/300/cheese,vineyard,wine"
   },
   {
     id: "exp-059",
@@ -613,7 +613,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Auckland, New Zealand",
     price: 36,
     rating: 4.5,
-    imageUrl: "https://picsum.photos/400/300?random=59"
+    imageUrl: "https://loremflickr.com/400/300/breathwork,harbor,marina"
   },
   {
     id: "exp-060",
@@ -623,7 +623,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Rotorua, New Zealand",
     price: 44,
     rating: 4.7,
-    imageUrl: "https://picsum.photos/400/300?random=60"
+    imageUrl: "https://loremflickr.com/400/300/redwood,forest,gianttrees"
   },
   {
     id: "exp-061",
@@ -633,7 +633,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Galway, Ireland",
     price: 93,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=61"
+    imageUrl: "https://loremflickr.com/400/300/coasteering,cliffjump,seacave"
   },
   {
     id: "exp-062",
@@ -643,7 +643,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Sydney, Australia",
     price: 52,
     rating: 4.6,
-    imageUrl: "https://picsum.photos/400/300?random=62"
+    imageUrl: "https://loremflickr.com/400/300/operahouse,backstage,sydney"
   },
   {
     id: "exp-063",
@@ -653,7 +653,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Taipei, Taiwan",
     price: 39,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=63"
+    imageUrl: "https://loremflickr.com/400/300/nightmarket,streetfood,taiwan"
   },
   {
     id: "exp-064",
@@ -663,7 +663,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Geneva, Switzerland",
     price: 94,
     rating: 4.6,
-    imageUrl: "https://picsum.photos/400/300?random=64"
+    imageUrl: "https://loremflickr.com/400/300/flotationtherapy,lake,relax"
   },
   {
     id: "exp-065",
@@ -673,7 +673,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Bergen, Norway",
     price: 79,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=65"
+    imageUrl: "https://loremflickr.com/400/300/fjord,mountain,waterfall"
   },
   {
     id: "exp-066",
@@ -683,7 +683,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Oludeniz, Turkey",
     price: 112,
     rating: 4.9,
-    imageUrl: "https://picsum.photos/400/300?random=66"
+    imageUrl: "https://loremflickr.com/400/300/paragliding,coast,flight"
   },
   {
     id: "exp-067",
@@ -693,7 +693,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Santiago, Chile",
     price: 33,
     rating: 4.6,
-    imageUrl: "https://picsum.photos/400/300?random=67"
+    imageUrl: "https://loremflickr.com/400/300/mural,artdistrict,santiago"
   },
   {
     id: "exp-068",
@@ -703,7 +703,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Brussels, Belgium",
     price: 61,
     rating: 4.7,
-    imageUrl: "https://picsum.photos/400/300?random=68"
+    imageUrl: "https://loremflickr.com/400/300/brewery,beer,belgium"
   },
   {
     id: "exp-069",
@@ -713,7 +713,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Split, Croatia",
     price: 34,
     rating: 4.5,
-    imageUrl: "https://picsum.photos/400/300?random=69"
+    imageUrl: "https://loremflickr.com/400/300/pilates,lagoon,sunset"
   },
   {
     id: "exp-070",
@@ -723,7 +723,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Nuwara Eliya, Sri Lanka",
     price: 41,
     rating: 4.7,
-    imageUrl: "https://picsum.photos/400/300?random=70"
+    imageUrl: "https://loremflickr.com/400/300/teaplantation,highland,valley"
   },
   {
     id: "exp-071",
@@ -733,7 +733,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Ilulissat, Greenland",
     price: 185,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=71"
+    imageUrl: "https://loremflickr.com/400/300/snowmobile,ice,glacier"
   },
   {
     id: "exp-072",
@@ -743,7 +743,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Accra, Ghana",
     price: 37,
     rating: 4.6,
-    imageUrl: "https://picsum.photos/400/300?random=72"
+    imageUrl: "https://loremflickr.com/400/300/fortress,colonial,coast"
   },
   {
     id: "exp-073",
@@ -753,7 +753,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Krakow, Poland",
     price: 49,
     rating: 4.7,
-    imageUrl: "https://picsum.photos/400/300?random=73"
+    imageUrl: "https://loremflickr.com/400/300/pierogi,soup,poland"
   },
   {
     id: "exp-074",
@@ -763,7 +763,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Seoul, South Korea",
     price: 38,
     rating: 4.6,
-    imageUrl: "https://picsum.photos/400/300?random=74"
+    imageUrl: "https://loremflickr.com/400/300/rooftop,zen,skyline"
   },
   {
     id: "exp-075",
@@ -773,7 +773,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Kinabalu, Malaysia",
     price: 58,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=75"
+    imageUrl: "https://loremflickr.com/400/300/rainforest,canopywalk,bridge"
   },
   {
     id: "exp-076",
@@ -783,7 +783,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Nassau, Bahamas",
     price: 125,
     rating: 4.7,
-    imageUrl: "https://picsum.photos/400/300?random=76"
+    imageUrl: "https://loremflickr.com/400/300/catamaran,snorkel,bahamas"
   },
   {
     id: "exp-077",
@@ -793,7 +793,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Buenos Aires, Argentina",
     price: 35,
     rating: 4.6,
-    imageUrl: "https://picsum.photos/400/300?random=77"
+    imageUrl: "https://loremflickr.com/400/300/theater,historic,buenosaires"
   },
   {
     id: "exp-078",
@@ -803,7 +803,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Lima, Peru",
     price: 56,
     rating: 4.9,
-    imageUrl: "https://picsum.photos/400/300?random=78"
+    imageUrl: "https://loremflickr.com/400/300/ceviche,seafood,peru"
   },
   {
     id: "exp-079",
@@ -813,7 +813,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Valletta, Malta",
     price: 72,
     rating: 4.6,
-    imageUrl: "https://picsum.photos/400/300?random=79"
+    imageUrl: "https://loremflickr.com/400/300/spa,mediterranean,pool"
   },
   {
     id: "exp-080",
@@ -823,7 +823,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Funchal, Portugal",
     price: 43,
     rating: 4.7,
-    imageUrl: "https://picsum.photos/400/300?random=80"
+    imageUrl: "https://loremflickr.com/400/300/cliffgarden,botanical,coast"
   },
   {
     id: "exp-081",
@@ -833,7 +833,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Gozo, Malta",
     price: 150,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=81"
+    imageUrl: "https://loremflickr.com/400/300/cavediving,scuba,cavern"
   },
   {
     id: "exp-082",
@@ -843,7 +843,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Hanoi, Vietnam",
     price: 28,
     rating: 4.7,
-    imageUrl: "https://picsum.photos/400/300?random=82"
+    imageUrl: "https://loremflickr.com/400/300/oldquarter,unesco,vietnam"
   },
   {
     id: "exp-083",
@@ -853,7 +853,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Copenhagen, Denmark",
     price: 64,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=83"
+    imageUrl: "https://loremflickr.com/400/300/bakery,coffee,copenhagen"
   },
   {
     id: "exp-084",
@@ -863,7 +863,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Wadi Rum, Jordan",
     price: 47,
     rating: 4.7,
-    imageUrl: "https://picsum.photos/400/300?random=84"
+    imageUrl: "https://loremflickr.com/400/300/desert,meditation,dunes"
   },
   {
     id: "exp-085",
@@ -873,7 +873,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Hofn, Iceland",
     price: 96,
     rating: 4.9,
-    imageUrl: "https://picsum.photos/400/300?random=85"
+    imageUrl: "https://loremflickr.com/400/300/glaciallagoon,ice,boat"
   },
   {
     id: "exp-086",
@@ -883,7 +883,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Nairobi, Kenya",
     price: 108,
     rating: 4.7,
-    imageUrl: "https://picsum.photos/400/300?random=86"
+    imageUrl: "https://loremflickr.com/400/300/savannah,atv,kenya"
   },
   {
     id: "exp-087",
@@ -893,7 +893,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Tunis, Tunisia",
     price: 30,
     rating: 4.5,
-    imageUrl: "https://picsum.photos/400/300?random=87"
+    imageUrl: "https://loremflickr.com/400/300/medina,alley,tunisia"
   },
   {
     id: "exp-088",
@@ -903,7 +903,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Beirut, Lebanon",
     price: 59,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=88"
+    imageUrl: "https://loremflickr.com/400/300/levant,mezze,beirut"
   },
   {
     id: "exp-089",
@@ -913,7 +913,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Utrecht, Netherlands",
     price: 26,
     rating: 4.4,
-    imageUrl: "https://picsum.photos/400/300?random=89"
+    imageUrl: "https://loremflickr.com/400/300/canal,mindful,walking"
   },
   {
     id: "exp-090",
@@ -923,7 +923,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Lucerne, Switzerland",
     price: 69,
     rating: 4.7,
-    imageUrl: "https://picsum.photos/400/300?random=90"
+    imageUrl: "https://loremflickr.com/400/300/meadow,mountain,picnic"
   },
   {
     id: "exp-091",
@@ -933,7 +933,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Madeira, Portugal",
     price: 119,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=91"
+    imageUrl: "https://loremflickr.com/400/300/canyoning,waterfall,canyon"
   },
   {
     id: "exp-092",
@@ -943,7 +943,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Lalibela, Ethiopia",
     price: 62,
     rating: 4.9,
-    imageUrl: "https://picsum.photos/400/300?random=92"
+    imageUrl: "https://loremflickr.com/400/300/monastery,chant,ethiopia"
   },
   {
     id: "exp-093",
@@ -953,7 +953,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Valencia, Spain",
     price: 73,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=93"
+    imageUrl: "https://loremflickr.com/400/300/paella,seafood,valencia"
   },
   {
     id: "exp-094",
@@ -963,7 +963,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Rotorua, New Zealand",
     price: 81,
     rating: 4.6,
-    imageUrl: "https://picsum.photos/400/300?random=94"
+    imageUrl: "https://loremflickr.com/400/300/thermalmud,spa,volcanic"
   },
   {
     id: "exp-095",
@@ -973,7 +973,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Zanzibar, Tanzania",
     price: 54,
     rating: 4.7,
-    imageUrl: "https://picsum.photos/400/300?random=95"
+    imageUrl: "https://loremflickr.com/400/300/mangrove,island,ecology"
   },
   {
     id: "exp-096",
@@ -983,7 +983,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Lombok, Indonesia",
     price: 98,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=96"
+    imageUrl: "https://loremflickr.com/400/300/summit,sunrise,climb"
   },
   {
     id: "exp-097",
@@ -993,7 +993,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Liverpool, United Kingdom",
     price: 27,
     rating: 4.5,
-    imageUrl: "https://picsum.photos/400/300?random=97"
+    imageUrl: "https://loremflickr.com/400/300/harbor,historic,liverpool"
   },
   {
     id: "exp-098",
@@ -1003,7 +1003,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Busan, South Korea",
     price: 65,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=98"
+    imageUrl: "https://loremflickr.com/400/300/koreanbbq,kimchi,busan"
   },
   {
     id: "exp-099",
@@ -1013,7 +1013,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Vancouver, Canada",
     price: 58,
     rating: 4.7,
-    imageUrl: "https://picsum.photos/400/300?random=99"
+    imageUrl: "https://loremflickr.com/400/300/forestbathing,woodland,relax"
   },
   {
     id: "exp-100",
@@ -1023,7 +1023,7 @@ const rawExperiences: ExperienceSeed[] = [
     destination: "Diani, Kenya",
     price: 77,
     rating: 4.8,
-    imageUrl: "https://picsum.photos/400/300?random=100"
+    imageUrl: "https://loremflickr.com/400/300/coralcoast,boat,marinelife"
   }
 ];
 

@@ -4,13 +4,14 @@ import Link from "next/link";
 import { experiences } from "@/data/experiences";
 
 type ExperienceDetailPageProps = {
-  params: {
+  params: Promise<{
     id: string;
-  };
+  }>;
 };
 
-export default function ExperienceDetailPage({ params }: ExperienceDetailPageProps) {
-  const experience = experiences.find((item) => item.id === params.id);
+export default async function ExperienceDetailPage({ params }: ExperienceDetailPageProps) {
+  const { id } = await params;
+  const experience = experiences.find((item) => item.id === id);
   const fullStars = Math.round(experience?.rating ?? 0);
 
   if (!experience) {

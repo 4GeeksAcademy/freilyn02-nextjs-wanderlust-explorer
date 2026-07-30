@@ -11,12 +11,12 @@ export default function FavoritesPage() {
 
   return (
     <section className="mx-auto w-full max-w-7xl py-6">
-      <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Mis Favoritos</h1>
-      <p className="mt-2 text-slate-600">Tus experiencias guardadas en una sola vista.</p>
+      <h1 className="font-heading text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">My Favorites</h1>
+      <p className="mt-2 text-slate-600">Your saved experiences in one place.</p>
 
       {favoriteExperiences.length === 0 ? (
         <div className="mt-8 rounded-2xl border border-dashed border-slate-300 p-10 text-center text-slate-600">
-          No tienes experiencias favoritas aun
+          You don&apos;t have any favorite experiences yet
         </div>
       ) : (
         <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-3">

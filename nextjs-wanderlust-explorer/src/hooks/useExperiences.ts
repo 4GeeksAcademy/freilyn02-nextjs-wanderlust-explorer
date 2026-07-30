@@ -32,14 +32,17 @@ export default function useExperiences() {
     : "";
 
   const filteredExperiences = useMemo(() => {
-    const trimmedSearch = search.trim().toLowerCase();
+    const trimmedSearch = search.trim();
+    const searchRegex = trimmedSearch
+      ? new RegExp(escapeRegExp(trimmedSearch), "i")
+      : null;
     const locationRegex = location
       ? new RegExp(escapeRegExp(location), "i")
       : null;
 
     return experiences.filter((experience) => {
-      const matchesSearch = trimmedSearch
-        ? experience.searchText.includes(trimmedSearch)
+      const matchesSearch = searchRegex
+        ? searchRegex.test(experience.title)
         : true;
 
       const matchesCategory = category ? experience.category === category : true;

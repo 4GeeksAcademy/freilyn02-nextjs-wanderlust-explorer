@@ -16,19 +16,19 @@ export default function ExperienceCard({ experience, imagePriority = false }: Ex
   const fullStars = Math.round(experience.rating);
 
   return (
-    <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-shadow duration-300 hover:shadow-lg">
+    <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-white shadow-sm transition-shadow duration-300 hover:shadow-lg">
       <div className="relative aspect-video w-full overflow-hidden">
         <button
           type="button"
           onClick={() => toggleFavorite(experience.id)}
           aria-label={favorite ? "Quitar de favoritos" : "Agregar a favoritos"}
-          className="absolute right-3 top-3 z-10 inline-flex h-9 w-9 items-center justify-center rounded-full bg-white/90 ring-1 ring-slate-200 backdrop-blur transition hover:scale-105"
+          className="absolute right-3 top-3 z-10 inline-flex h-9 w-9 items-center justify-center rounded-full bg-white/90 ring-1 ring-border backdrop-blur transition hover:scale-105"
         >
           <svg
             viewBox="0 0 24 24"
             className={[
               "h-5 w-5 transition-colors",
-              favorite ? "fill-rose-500 text-rose-500" : "fill-none text-slate-500",
+              favorite ? "fill-rose-500 text-rose-500" : "fill-none text-text-muted",
             ].join(" ")}
             stroke="currentColor"
             strokeWidth="2"
@@ -51,10 +51,10 @@ export default function ExperienceCard({ experience, imagePriority = false }: Ex
 
       <div className="flex flex-1 flex-col space-y-3 p-4 sm:p-5">
         <div className="flex items-start justify-between gap-3">
-          <span className="inline-flex rounded-full bg-slate-100 px-3 py-1.5 text-xs font-bold uppercase tracking-wider text-slate-700">
+          <span className="inline-flex rounded-full bg-surface px-3 py-1.5 text-xs font-bold uppercase tracking-wider text-primary">
             {experience.category}
           </span>
-          <span className="shrink-0 text-sm font-semibold text-slate-900">
+          <span className="shrink-0 text-sm font-semibold text-text">
             {new Intl.NumberFormat("en-US", {
               style: "currency",
               currency: "USD",
@@ -64,7 +64,7 @@ export default function ExperienceCard({ experience, imagePriority = false }: Ex
         </div>
 
         <div className="space-y-1">
-          <h3 className="line-clamp-2 text-lg font-semibold leading-tight text-slate-900">
+          <h3 className="font-heading line-clamp-2 text-lg font-semibold leading-tight text-text">
             {experience.title}
           </h3>
           <span className="inline-flex rounded-full bg-sky-50 px-2.5 py-1 text-xs font-medium text-sky-700 ring-1 ring-sky-100">
@@ -72,7 +72,7 @@ export default function ExperienceCard({ experience, imagePriority = false }: Ex
           </span>
         </div>
 
-        <p className="line-clamp-3 text-sm leading-relaxed text-slate-700">
+        <p className="line-clamp-3 text-sm leading-relaxed text-text-muted">
           {experience.description}
         </p>
 
@@ -96,7 +96,7 @@ export default function ExperienceCard({ experience, imagePriority = false }: Ex
               );
             })}
           </div>
-          <span className="text-sm font-medium text-slate-700">
+          <span className="text-sm font-medium text-text-muted">
             {experience.rating.toFixed(1)}
           </span>
         </div>

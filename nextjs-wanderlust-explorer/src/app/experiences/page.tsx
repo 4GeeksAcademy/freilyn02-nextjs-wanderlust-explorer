@@ -3,8 +3,18 @@
 import { useMemo } from "react";
 
 import ExperienceCard from "../../components/ExperienceCard";
+import FilterBar from "../../components/FilterBar";
+import SearchBar from "../../components/SearchBar";
 import { experiences as allExperiences } from "../../data/experiences";
 import useExperiences from "../../hooks/useExperiences";
+
+const categoryLabels: Record<string, string> = {
+  Adventure: "Adventure",
+  Food: "Food",
+  Culture: "Culture",
+  Wellness: "Wellness",
+  Nature: "Nature",
+};
 
 export default function ExperiencesPage() {
   const { experiences, filters, categories, updateFilters } = useExperiences();
@@ -26,52 +36,25 @@ export default function ExperiencesPage() {
       </header>
 
       <section className="mb-8 rounded-2xl border border-border bg-white p-4 shadow-sm sm:p-6">
-        <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
-          <label className="flex flex-col gap-2">
-            <span className="text-sm font-medium text-slate-700">Search</span>
-            <input
-              type="text"
-              value={filters.search}
-              onChange={(event) => updateFilters({ search: event.target.value })}
-              placeholder="E.g. Trek, sushi, spa..."
-              className="h-11 rounded-lg border border-border px-3 text-sm outline-none ring-0 transition focus:border-primary"
-            />
-          </label>
-
-          <label className="flex flex-col gap-2">
-            <span className="text-sm font-medium text-slate-700">Category</span>
-            <select
-              value={filters.category}
-              onChange={(event) =>
-                updateFilters({ category: event.target.value as (typeof categories)[number] | "" })
-              }
-              className="h-11 rounded-lg border border-border bg-white px-3 text-sm outline-none ring-0 transition focus:border-primary"
-            >
-              <option value="">All categories</option>
-              {categories.map((category) => (
-                <option key={category} value={category}>
-                  {category}
-                </option>
-              ))}
-            </select>
-          </label>
-
-          <label className="flex flex-col gap-2">
-            <span className="text-sm font-medium text-slate-700">Location</span>
-            <select
-              value={filters.location}
-              onChange={(event) => updateFilters({ location: event.target.value })}
-              className="h-11 rounded-lg border border-border bg-white px-3 text-sm outline-none ring-0 transition focus:border-primary"
-            >
-              <option value="">All locations</option>
-              {locationOptions.map((location) => (
-                <option key={location} value={location}>
-                  {location}
-                </option>
-              ))}
-            </select>
-          </label>
+        <div className="mb-4">
+          <SearchBar
+            value={filters.search}
+            onChange={(value) => updateFilters({ search: value })}
+            placeholder="E.g. Trek, sushi, spa..."
+          />
         </div>
+
+        <FilterBar
+          selectedCategory={filters.category}
+          selectedDestination={filters.location}
+          categories={[...categories]}
+          destinations={locationOptions}
+          categoryLabels={categoryLabels}
+          onSelectCategory={(value) =>
+            updateFilters({ category: value as (typeof categories)[number] | "" })
+          }
+          onSelectDestination={(value) => updateFilters({ location: value })}
+        />
       </section>
 
       {experiences.length === 0 ? (

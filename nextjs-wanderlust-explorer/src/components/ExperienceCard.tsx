@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 
 import { useFavorites } from "../context/FavoritesContext";
 import type { Experience } from "../data/experiences";
@@ -17,39 +18,46 @@ export default function ExperienceCard({ experience, imagePriority = false }: Ex
 
   return (
     <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-white shadow-sm transition-shadow duration-300 hover:shadow-lg">
-      <div className="relative aspect-video w-full overflow-hidden">
-        <button
-          type="button"
-          onClick={() => toggleFavorite(experience.id)}
-          aria-label={favorite ? "Quitar de favoritos" : "Agregar a favoritos"}
-          className="absolute right-3 top-3 z-10 inline-flex h-9 w-9 items-center justify-center rounded-full bg-white/90 ring-1 ring-border backdrop-blur transition hover:scale-105"
+      {/* Sits above the Link below (higher z-index) so it can be clicked
+          without triggering navigation to the detail page. */}
+      <button
+        type="button"
+        onClick={() => toggleFavorite(experience.id)}
+        aria-label={favorite ? "Quitar de favoritos" : "Agregar a favoritos"}
+        className="absolute right-3 top-3 z-20 inline-flex h-9 w-9 items-center justify-center rounded-full bg-white/90 ring-1 ring-border backdrop-blur transition hover:scale-105"
+      >
+        <svg
+          viewBox="0 0 24 24"
+          className={[
+            "h-5 w-5 transition-colors",
+            favorite ? "fill-rose-500 text-rose-500" : "fill-none text-text-muted",
+          ].join(" ")}
+          stroke="currentColor"
+          strokeWidth="2"
+          aria-hidden="true"
         >
-          <svg
-            viewBox="0 0 24 24"
-            className={[
-              "h-5 w-5 transition-colors",
-              favorite ? "fill-rose-500 text-rose-500" : "fill-none text-text-muted",
-            ].join(" ")}
-            stroke="currentColor"
-            strokeWidth="2"
-            aria-hidden="true"
-          >
-            <path d="M12 21s-6.716-4.36-9.193-8.027C.854 10.08 1.49 6.37 4.59 4.724c2.28-1.21 4.707-.611 6.41 1.07 1.703-1.681 4.13-2.28 6.41-1.07 3.1 1.646 3.736 5.356 1.783 8.249C18.716 16.64 12 21 12 21Z" />
-          </svg>
-        </button>
+          <path d="M12 21s-6.716-4.36-9.193-8.027C.854 10.08 1.49 6.37 4.59 4.724c2.28-1.21 4.707-.611 6.41 1.07 1.703-1.681 4.13-2.28 6.41-1.07 3.1 1.646 3.736 5.356 1.783 8.249C18.716 16.64 12 21 12 21Z" />
+        </svg>
+      </button>
 
-        <Image
-          src={experience.imageUrl}
-          alt={experience.title}
-          fill
-          priority={imagePriority}
-          loading={imagePriority ? "eager" : undefined}
-          sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 33vw"
-          className="object-cover transition duration-300 group-hover:scale-105"
-        />
-      </div>
+      <Link
+        href={`/experiences/${experience.id}`}
+        className="flex h-full flex-col"
+        aria-label={`Ver detalles de ${experience.title}`}
+      >
+        <div className="relative aspect-video w-full overflow-hidden">
+          <Image
+            src={experience.imageUrl}
+            alt={experience.title}
+            fill
+            priority={imagePriority}
+            loading={imagePriority ? "eager" : undefined}
+            sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 33vw"
+            className="object-cover transition duration-300 group-hover:scale-105"
+          />
+        </div>
 
-      <div className="flex flex-1 flex-col space-y-3 p-4 sm:p-5">
+        <div className="flex flex-1 flex-col space-y-3 p-4 sm:p-5">
         <div className="flex items-start justify-between gap-3">
           <span className="inline-flex rounded-full bg-surface px-3 py-1.5 text-xs font-bold uppercase tracking-wider text-primary">
             {experience.category}
@@ -100,8 +108,8 @@ export default function ExperienceCard({ experience, imagePriority = false }: Ex
             {experience.rating.toFixed(1)}
           </span>
         </div>
-
-      </div>
+        </div>
+      </Link>
     </article>
   );
 }

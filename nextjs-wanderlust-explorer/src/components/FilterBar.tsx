@@ -1,70 +1,79 @@
 type FilterBarProps = {
-  searchTerm: string;
   selectedCategory: string;
   selectedDestination: string;
   categories: string[];
   destinations: string[];
   categoryLabels: Record<string, string>;
-  onChangeSearch: (value: string) => void;
   onSelectCategory: (value: string) => void;
   onSelectDestination: (value: string) => void;
 };
 
 export default function FilterBar({
-  searchTerm,
   selectedCategory,
   selectedDestination,
   categories,
   destinations,
   categoryLabels,
-  onChangeSearch,
   onSelectCategory,
   onSelectDestination,
 }: FilterBarProps) {
   return (
-    <section className="mb-8 rounded-2xl border border-border bg-white p-4 shadow-sm sm:p-6">
-      <input
-        type="text"
-        value={searchTerm}
-        onChange={(e) => onChangeSearch(e.target.value)}
-        placeholder="Buscar experiencias..."
-        className="mb-4 w-full rounded-xl border border-border p-3 text-sm outline-none ring-0 transition focus:border-primary"
-      />
+    <div className="flex flex-col gap-4">
+      <div>
+        <span className="mb-2 block text-sm font-medium text-slate-700">Category</span>
+        <div className="flex flex-wrap gap-2">
+          <button
+            type="button"
+            onClick={() => onSelectCategory("")}
+            className={[
+              "rounded-full px-3 py-2 text-sm font-medium transition-colors",
+              selectedCategory === ""
+                ? "bg-accent text-white"
+                : "bg-surface text-text-muted hover:bg-border",
+            ].join(" ")}
+            aria-pressed={selectedCategory === ""}
+          >
+            All categories
+          </button>
 
-      <div className="flex flex-wrap gap-2">
-        {categories.map((category) => {
-          const active = selectedCategory === category;
+          {categories.map((category) => {
+            const active = selectedCategory === category;
 
-          return (
-            <button
-              key={category}
-              type="button"
-              onClick={() => onSelectCategory(category)}
-              className={[
-                "rounded-full px-3 py-2 text-sm font-medium transition-colors",
-                active
-                  ? "bg-accent text-white"
-                  : "bg-surface text-text-muted hover:bg-border",
-              ].join(" ")}
-              aria-pressed={active}
-            >
-              {categoryLabels[category] ?? category}
-            </button>
-          );
-        })}
+            return (
+              <button
+                key={category}
+                type="button"
+                onClick={() => onSelectCategory(category)}
+                className={[
+                  "rounded-full px-3 py-2 text-sm font-medium transition-colors",
+                  active
+                    ? "bg-accent text-white"
+                    : "bg-surface text-text-muted hover:bg-border",
+                ].join(" ")}
+                aria-pressed={active}
+              >
+                {categoryLabels[category] ?? category}
+              </button>
+            );
+          })}
+        </div>
       </div>
 
-      <select
-        value={selectedDestination}
-        onChange={(e) => onSelectDestination(e.target.value)}
-        className="mt-4 w-full rounded-xl border border-border p-3 text-sm outline-none ring-0 transition focus:border-primary"
-      >
-        {destinations.map((destination) => (
-          <option key={destination} value={destination}>
-            {destination}
-          </option>
-        ))}
-      </select>
-    </section>
+      <label className="flex flex-col gap-2">
+        <span className="text-sm font-medium text-slate-700">Location</span>
+        <select
+          value={selectedDestination}
+          onChange={(event) => onSelectDestination(event.target.value)}
+          className="h-11 w-full rounded-lg border border-border bg-white px-3 text-sm outline-none ring-0 transition focus:border-primary"
+        >
+          <option value="">All locations</option>
+          {destinations.map((destination) => (
+            <option key={destination} value={destination}>
+              {destination}
+            </option>
+          ))}
+        </select>
+      </label>
+    </div>
   );
 }
